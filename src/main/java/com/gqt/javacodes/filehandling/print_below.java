@@ -1,0 +1,24 @@
+package com.gqt.javacodes.filehandling;
+
+import java.util.ArrayList;
+
+public class print_below {
+	public static void main(String[] args) {
+		ArrayList<Integer> al=new ArrayList<Integer>();
+		al.add(100);
+		al.add(50);
+		al.add(150);
+		al.add(25);
+		al.add(467);
+		al.add(1);
+		al.add(98);
+		al.add(75);
+		al.add(125);
+		al.add(175);
+		System.out.println(al);
+		System.out.println("-------------------");
+		al.stream().forEach(i->System.out.println(i));
+		System.out.println("--------------");
+		al.stream().forEach(System.out::println);
+	}
+}
